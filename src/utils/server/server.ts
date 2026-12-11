@@ -370,7 +370,10 @@ export const checkServerCompatibility = (
     minServerBuild: any,
     build: any,
     vextVersion: any
-) => {
+) => {        
+    if (server.protocolCompatible === false)
+        return "This server uses an incompatible Battlefield 3 version.";
+
     if (!isMapAvailable(server, availableXPacks))
         return 'This server is running a map you do not currently have installed.';
 

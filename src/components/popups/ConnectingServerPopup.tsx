@@ -59,6 +59,10 @@ const ConnectingServerPopup: React.FC = () => {
                 case 8:
                     text = 'Failed to establish a connection to the server.';
                     break;
+
+                case 9:
+                    text = 'This server uses an incompatible Battlefield 3 version.';
+                    break;
             }
         }
 
